@@ -1,4 +1,1 @@
-node_modules/
-session/
-database.json
-.env
+module.exports = async () => {}
